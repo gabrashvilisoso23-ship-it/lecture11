@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+}
+
+.ferari {
+  position: absolute;
+  background-color: rgb(110, 110, 110);
+  animation-name: ferari;
+  animation-duration: 18s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in;
+}
+
+.ferari1 {
+  position: absolute;
+  background-color: rgb(110, 110, 110);
+  left: 1300px;
+  top: 10px;
+}
+
+.street {
+  width: 1500px;
+  height: 350px;
+  margin-top: 500px;
+
+  background-color: rgb(110, 110, 110);
+}
+
+.lines {
+  border: 5px dashed #fff;
+  height: 0px;
+  width: 100%;
+  position: absolute;
+  top: 50%;
+}
+
+.cls {
+  position: absolute;
+  left: 1300px;
+  top: 190px;
+  width: 2px;
+  height: 2px;
+  font-size: 2px;
+  animation-name: car;
+  animation-duration: 15s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in;
+}
+
+@keyframes car {
+  from {
+    transform: translateX(1vw);
+  }
+  to {
+    transform: translateX(-300vw);
+  }
+}
+
+@keyframes ferari {
+  from {
+    transform: translateX(1vw);
+  }
+  to {
+    transform: translateX(-300vw);
+  }
+}
+
+.sky {
+  position: absolute;
+  width: 1500px;
+  height: 500px;
+  background-color: rgb(42, 157, 230);
+  top: -500px;
+  left: 0;
+}
+
+.xe {
+  display: flex;
+  gap: 60px;
+  position: absolute;
+  top: 300px;
+
+  left: 0;
+  animation-name: xe;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in;
+}
+
+@keyframes xe {
+  from {
+    transform: translateX(-20vw);
+  }
+  to {
+    transform: translateX(120vw);
+  }
+}
+
+.sky_1 {
+  display: flex;
+  gap: 60px;
+  position: absolute;
+  top: 10px;
+  animation-name: sky;
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in;
+}
+
+@keyframes sky {
+  from {
+    transform: translateX(1vw);
+  }
+  to {
+    transform: translateX(-300vw);
+  }
+}
